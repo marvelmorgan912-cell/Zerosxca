@@ -1,0 +1,153 @@
+name: Fiona
+description: "Bug WhatsApp Crasher"
+publish_to: 'none'
+version: 10.0.0
+
+environment:
+  sdk: ^3.8.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.6.0
+  provider: ^6.1.2
+  gal: ^2.3.0
+  flutter_animate: ^4.5.0
+  cloud_firestore: ^5.4.4
+  intl: ^0.19.0
+  url_launcher: ^6.2.6
+  http_parser: ^4.0.2
+  audioplayers: ^5.2.1
+  shimmer: ^3.0.0
+  webview_flutter: ^4.10.0
+  youtube_player_flutter: ^9.0.0
+  cached_network_image: ^3.4.1
+  cupertino_icons: ^1.0.8
+  webview_flutter_android: ^4.0.0
+  webview_flutter_wkwebview: ^3.20.0
+  shared_preferences: ^2.2.2
+  device_info_plus: ^10.1.0
+  carousel_slider: 4.0.0
+  web_socket_channel: ^2.4.0
+  network_info_plus: ^4.1.0
+  permission_handler: ^11.0.0
+  socket_io_client: ^2.0.3
+  font_awesome_flutter: ^10.7.0
+  path_provider: ^2.1.1
+  share_plus: ^7.0.1
+  chewie: ^1.5.2
+  image_picker: ^1.0.7
+  video_player: ^2.9.2
+  gallery_saver_plus: ^3.2.9
+  dio: ^5.9.0
+  email_validator: ^3.0.0
+  open_filex: ^4.7.0
+  smooth_page_indicator: ^1.2.1
+  firebase_messaging: ^15.1.3
+  firebase_core: ^3.6.0
+  firebase_database: ^11.3.10
+  battery_plus: ^6.0.1
+  system_info2: ^4.1.0
+  firebase_auth: ^5.3.1
+  wakelock_plus: ^1.2.5
+  flutter_secure_storage: ^9.2.2
+  dartssh2: ^2.10.0
+  fluttertoast: ^8.2.4
+  file_picker: ^8.0.0
+  google_fonts: ^6.2.1
+  archive: ^3.6.1
+  google_mlkit_text_recognition: ^0.13.0
+  flutter_markdown: ^0.7.4+1
+  markdown: ^7.2.2
+  flutter_background_service: ^5.0.10
+  flutter_local_notifications: ^17.2.3
+  mailer: ^6.1.0
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  wifi_iot: ^0.3.19+2
+  iconsax: ^0.0.8
+  flutter_tts: ^4.0.2
+
+dev_dependencies:
+  flutter_launcher_icons: ^0.13.1
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path_android: assets/icon/icon.jpg
+  image_path_ios: assets/icon/icon/icon.jpg
+  image_path: assets/icon/icon.jpg
+  min_sdk_android: 21
+
+flutter:
+  uses-material-design: true
+
+  # ═══════════════════════════════════════════════════════════════
+  # ASSETS
+  # ═══════════════════════════════════════════════════════════════
+  assets:
+    # Icon & Logo
+    - assets/icon/icon.jpg
+    - assets/images/logo.jpg
+    - assets/images/logo.png
+
+    # Banner & Background
+    - assets/images/banner.jpg
+    - assets/images/bg.jpg
+    - assets/images/landing.jpg
+    - assets/images/profile_card_bg.jpg
+
+    # OTAX Banner & Logo
+    - assets/images/otax_banner.png
+    - assets/images/otax_logo.png
+    - assets/images/avatar_default.png
+    - assets/images/xyanzzi.png
+    - assets/images/xyanz.png
+    - assets/images/twoblue_logo.png
+
+    # Lain-lain
+    - assets/images/qris_owner.jpg
+    - assets/images/reze.png
+    - assets/images/twoblue.png
+
+    # Audio
+    - assets/audio/
+    - assets/audio/breakbeat_dream.mp3
+
+    # Video
+    - assets/videos/landing.mp4
+    - assets/videos/splash.mp4
+    - assets/videos/landing_intro.mp4
+    - assets/videos/banner.mp4
+    - assets/videos/background.mp4
+
+  # ═══════════════════════════════════════════════════════════════
+  # FONTS (SUDAH DIPERBAIKI)
+  # ═══════════════════════════════════════════════════════════════
+  fonts:
+    - family: Orbitron
+      fonts:
+        - asset: fonts/Orbitron-Regular.ttf
+        - asset: fonts/Orbitron-Bold.ttf
+          weight: 700
+        - asset: fonts/Orbitron-Black.ttf
+          weight: 900
+
+    - family: Qaxer
+      fonts:
+        - asset: lib/assets/Qaxer.ttf # <--- DIPERBAIKI INDENTASINYA
+
+    - family: ShareTechMono
+      fonts:
+        - asset: fonts/ShareTechMono-Regular.ttf
+
+    - family: Aktura
+      fonts:
+        - asset: lib/assets/Aktura-Regular.ttf
+
+    - family: ready
+      fonts:
+        - asset: lib/assets/ready.ttf
