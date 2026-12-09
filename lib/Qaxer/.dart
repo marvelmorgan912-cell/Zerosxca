@@ -1,3 +1,3 @@
 class Api {
-  static const String api = "http://cp.zyrostore.id:3891";
+  static const String api = "http://paneldrk.pteroqdactyl.my.id:4503";
 }
